@@ -1,4 +1,4 @@
-# Forma · Robert
+# Robert
 
 Estudio facial 3D en el navegador con Robert como único modelo, con 478 puntos que siguen tu cara con la cámara: https://davidfanvilla.github.io/forma-face-studio-app/
 
